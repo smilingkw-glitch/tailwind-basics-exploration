@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind CSS Basics Exploration</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="bg-white shadow p-4 flex flex-col md:flex-row md:justify-between md:items-center gap-4">
+    <h1 class="text-xl font-bold">My Tailwind App</h1>
+
+    <div class="flex flex-col md:flex-row gap-4">
+      <a href="#" class="hover:text-blue-600">Home</a>
+      <a href="#" class="hover:text-blue-600">Features</a>
+      <a href="#" class="hover:text-blue-600">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="p-8 text-center">
+    <h2 class="text-xl md:text-3xl lg:text-5xl font-bold bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">
+      Tailwind CSS Basics
+    </h2>
+
+    <div class="mt-6 flex justify-center">
+      <img
+        src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+        alt="Hero"
+        class="rounded-lg shadow-lg transform transition hover:scale-105 w-72"
+      />
+    </div>
+
+    <button
+      class="mt-6 px-6 py-2 rounded bg-gray-200 hover:bg-gray-300 active:bg-gray-400 transition"
+    >
+      Click Me
+    </button>
+  </section>
+
+  <!-- ================= LIST STYLING ================= -->
+  <section class="p-8">
+    <ul class="list-disc list-inside pl-5 space-y-2">
+      <li class="hover:text-blue-600">Tailwind Utilities</li>
+      <li class="hover:text-blue-600">Responsive Design</li>
+      <li class="hover:text-blue-600">Hover & Focus Effects</li>
+    </ul>
+  </section>
+
+  <!-- ================= FEATURES GRID ================= -->
+  <section class="p-8 mt-10">
+    <h3 class="text-2xl font-bold mb-6 text-center">Features</h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-lg shadow p-4">
+        <img
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+          class="rounded mb-4 h-40 w-full object-cover"
+        />
+        <h4 class="font-bold text-lg">Card Title</h4>
+        <p class="text-sm text-gray-600">This is a card description.</p>
+        <button class="mt-3 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+          Read More
+        </button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-lg shadow p-4">
+        <img
+          src="https://images.unsplash.com/photo-1508780709619-79562169bc64"
+          class="rounded mb-4 h-40 w-full object-cover"
+        />
+        <h4 class="font-bold text-lg">Card Title</h4>
+        <p class="text-sm text-gray-600">This is a card description.</p>
+        <button class="mt-3 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+          Read More
+        </button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-lg shadow p-4">
+        <img
+          src="https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+          class="rounded mb-4 h-40 w-full object-cover"
+        />
+        <h4 class="font-bold text-lg">Card Title</h4>
+        <p class="text-sm text-gray-600">This is a card description.</p>
+        <button class="mt-3 px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600">
+          Read More
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TABLE ================= -->
+  <section class="p-8 overflow-x-auto">
+    <table class="w-full border border-gray-300">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="border p-2">Name</th>
+          <th class="border p-2">Role</th>
+          <th class="border p-2">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="hover:bg-gray-100">
+          <td class="border p-2">A</td>
+          <td class="border p-2">Admin</td>
+          <td class="border p-2">Active</td>
+        </tr>
+        <tr class="bg-gray-50 hover:bg-gray-100">
+          <td class="border p-2">B</td>
+          <td class="border p-2">User</td>
+          <td class="border p-2">Inactive</td>
+        </tr>
+        <tr class="hover:bg-gray-100">
+          <td class="border p-2">C</td>
+          <td class="border p-2">Editor</td>
+          <td class="border p-2">Active</td>
+        </tr>
+        <tr class="bg-gray-50 hover:bg-gray-100">
+          <td class="border p-2">D</td>
+          <td class="border p-2">User</td>
+          <td class="border p-2">Active</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ================= CONTACT FORM ================= -->
+  <section class="p-8 max-w-md mx-auto">
+    <h3 class="text-xl font-bold mb-4 text-center">Contact Us</h3>
+
+    <form class="space-y-4">
+      <input
+        type="text"
+        placeholder="Name"
+        class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+
+      <input
+        type="email"
+        placeholder="Email"
+        class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+
+      <input
+        type="password"
+        placeholder="Password"
+        class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+
+      <button
+        class="w-full bg-blue-500 text-white py-2 rounded hover:bg-blue-600"
+      >
+        Submit
+      </button>
+    </form>
+  </section>
+
+</body>
+</html>
